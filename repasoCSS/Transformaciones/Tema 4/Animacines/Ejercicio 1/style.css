@@ -1,0 +1,34 @@
+*,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.figure__cortina {
+    height: 600px;
+    margin: 10px auto;
+    width: 300px;
+    position: relative;
+    animation-name: cortina;
+    animation-duration: 4s;
+}
+
+.img__cortina {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+@keyframes cortina {
+
+    from {
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    to {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}

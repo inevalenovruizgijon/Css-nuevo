@@ -1,0 +1,25 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.svg{
+    width: 500px;
+}
+#Vector_16{
+    animation-name: corazon-animation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+    transform-origin :center;
+}
+
+@keyframes corazon-animation {
+    from{
+        transform: scale(0) rotate(0);
+    }
+    to{
+        transform: scale(1) rotate(360deg);
+    }
+}

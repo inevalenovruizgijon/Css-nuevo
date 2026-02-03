@@ -1,0 +1,85 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-image: url(img/pexels-girlvsglobe86-300284270-30404377.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Raleway',sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    justify-content: center;
+    align-items: center;
+}
+ .form__group{
+    display: flex;
+    width: 80%;
+    flex-direction: row;
+    justify-content:flex-end;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+} 
+.form__label{
+    width: 30%;
+    text-align: left;
+}
+.form__input{
+    height: 30px;
+    width: 70%;
+}
+.form__title{
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.form__input--mensaje{
+    height: 50px;
+}
+.form__button{
+    align-self: flex-end;
+    margin-bottom: 40px;
+    width: 100px;
+    height: 35px;
+    background-image: linear-gradient(to right , blue 40%,  darkblue 80%,  black 100%);
+    color: white;
+    width: 100%;
+}
+.form__send{
+    width: 80%;
+    display: flex;
+    justify-content: flex-end;
+}
+.form__row {
+  display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+.form__row .form__group .form__input{
+    align-self: flex-start;
+}
+@media(min-width:800px){
+    
+}

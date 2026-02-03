@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.img__container{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.figure__container{
+    height: 90vh;
+    width: 400px;
+    margin: 5vh auto;
+}
+
+.img__container--front{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.figure__container--front{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0,0.5);
+    width: 80%;
+    height: 80vh;
+    margin: auto;
+    padding: 10vh 10%;
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    transition: all 1s;
+}
+
+.link__cerrar{
+    position: absolute;
+    color: white;
+    background-color: rgb(255, 53, 53);
+    padding: 10px;
+    text-decoration: none;
+    top: 10%;
+    right: 10%;
+}
+
+.figure__container--front:target{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}

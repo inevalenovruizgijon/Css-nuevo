@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pi-svg{
+    display: block;
+    width: 500px;
+    margin: 0 auto;
+}
+
+#pi{
+    transform-box: fill-box;
+    transform-origin: center;
+    animation-name: pi-animation;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+}
+
+@keyframes pi-animation {
+    from{
+        transform: scale(0) rotate(0);
+    }
+
+    to{
+        transform: scale(1) rotate(1turn);
+    }
+}

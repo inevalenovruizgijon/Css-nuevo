@@ -1,0 +1,48 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-image: url(img/pexels-girlvsglobe86-300284270-30404377.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Raleway',sans-serif;
+}
+.contact{
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+.contact__form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    justify-content: center;
+}
+.contact__legend{
+    font-weight: bold;
+
+}
+.contact__field{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.contact__name-phone-container{
+    display: flex;
+    width: 100%;
+}
+.contact__field--50{
+}

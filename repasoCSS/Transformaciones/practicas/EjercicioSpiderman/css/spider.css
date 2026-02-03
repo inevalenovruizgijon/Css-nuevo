@@ -1,0 +1,24 @@
+body{
+    background-color: black;
+}
+img{
+    position: fixed;
+    top: 0%;
+     transform: translateY(-120px); 
+    
+}
+
+.container{
+    overflow: hidden;
+    z-index: 4;
+    background-color: blue;
+    height: 500px;
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px
+}
+
+.container:hover .spidey{
+    transform: translateY(0);
+}

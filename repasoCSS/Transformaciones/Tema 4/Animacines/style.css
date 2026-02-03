@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 1px solid red;
+    color: fff;
+    height: 600px;
+    width: 600px;
+    font-family: sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    margin: 100px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.element{
+    background-color: blue;
+    border: 1px solid black;
+    color: fff;
+    height: 200px;
+    width: 200px;
+    font-family: sans-serif;
+    font-size: 2rem;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation-name: color-change;
+    animation-duration: 4s;
+    animation-delay: 1s;
+    animation-timing-function: ease-in-out;
+    /* animation-iteration-count: infinite; */
+    /* animation-play-state: paused; */
+    /* animation-direction: alternate; */
+    animation-fill-mode: both;
+}
+
+.container:hover .element{
+    /* animation-play-state: running; */
+}
+
+
+@keyframes color-change{
+
+from{
+    background-color:  burlywood;
+    transform: scale(0);
+}
+
+25%{
+    background-color: cornflowerblue;
+}
+
+50%{
+    background-color: crimson;
+}
+
+75%{
+    background-color: darkmagenta;
+}
+
+to{
+    background-color: greenyellow;
+        transform: scale(1)rotate(2turn);
+
+}
+}

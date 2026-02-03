@@ -1,0 +1,56 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.container__botones{
+    display: flex;
+}
+.container__activar{
+    height: 30px;
+    width: 250px;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+a{
+    color: white;
+
+}
+.container__desactivar{
+    height: 30px;
+    width: 250px;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+.container__desactivar:active{
+    transform: scale(1.2);
+}
+.container__activar:active{
+    transform: scale(1.2);
+}
+
+.cuadrado{
+    width: 200px;
+    height: 150px;
+    background-color: red;
+    margin-left: 10px;
+
+    transition: transform 2s;
+}
+span{
+    color: white;
+    font-size: 2rem;
+}
+
+:target{
+    transform: rotate(180deg);
+    transition: transform 1s ease-in-out;
+}
+

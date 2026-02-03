@@ -1,0 +1,72 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+@font-face {
+  font-family: "NotoSans";
+  src: url("../fonts/NotoSansTC-Regular.otf") format("otf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Staatliches";
+  src: url("../fonts/Staatliches-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+body{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+.form{
+    display: grid;
+    gap: 50px
+    ;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(5,1fr);
+    grid-template-areas: 
+    "title title"
+    "name name"
+    "email email" 
+    "message message"
+    "button .";
+    width: 40%;
+}
+.form__title{
+    grid-area: title;
+}
+.form__name{
+    grid-area: name;
+}
+.form__mail{
+    grid-area: email;
+}
+.form__area{
+    grid-area: message;
+}
+.form__btn{
+    grid-area: button;
+}
+
+.svg{
+    width: 50%;
+}
+.svg__img{
+    width: 40%;
+}
+.form__btn{
+    text-decoration: none;
+    color: black;
+    background-color: blue;
+    }

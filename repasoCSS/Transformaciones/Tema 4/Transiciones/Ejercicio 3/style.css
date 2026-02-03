@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    margin: 100px auto;
+    font-size: 2rem;
+    color: white;
+    padding: 10px;
+    transition: all 2s ease-in-out;
+}
+
+.btn{
+    background-color: rgb(106, 106, 231);
+    color: white;
+    padding: 20px 50px;
+    display: inline-block;
+    margin-right: 100px;
+    transition: transform 2s;
+}
+
+.enlaces{
+    margin: 50px;
+}
+
+.btn:active{
+    transform: scale(1.5);
+}
+
+.container:target{
+    transform: rotate(1turn);
+    background-color: blue;
+}

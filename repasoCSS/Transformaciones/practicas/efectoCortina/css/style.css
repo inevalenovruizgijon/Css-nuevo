@@ -1,0 +1,25 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body{
+    display: flex;
+    align-items: center;
+}
+
+@keyframes cortina {
+    0% {
+        clip-path: inset(0 0 100% 0);
+  }
+  100%{
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.container__img{
+    margin: auto;
+    animation: cortina 2.5s ease-out forwards;
+}
+
